@@ -1,2 +1,5 @@
 # ng-dev
-Deep dive articles on angular, ML, 
+
+## Deep dive articles centered around Angular
+
+
